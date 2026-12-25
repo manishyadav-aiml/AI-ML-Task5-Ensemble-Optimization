@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn>=1.3
+matplotlib
+joblib
+xgboost
+reportlab
+pillow
+pypdf
+jupyter

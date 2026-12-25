@@ -1,0 +1,436 @@
+{
+  "n_train": 455,
+  "n_test": 114,
+  "n_malignant": 212,
+  "n_benign": 357,
+  "has_xgboost": true,
+  "sheet_grid_best": {
+    "max_depth": 5,
+    "n_estimators": 100
+  },
+  "sheet_grid_best_cv_acc": 0.953831183920065,
+  "sheet_grid_table": [
+    {
+      "n_estimators": 100,
+      "max_depth": 5,
+      "train_acc": 0.9956067975218574,
+      "cv_acc": 0.953831183920065,
+      "cv_std": 0.00938727000056433,
+      "rank": 1
+    },
+    {
+      "n_estimators": 50,
+      "max_depth": 7,
+      "train_acc": 1.0,
+      "cv_acc": 0.9538021377948183,
+      "cv_std": 0.016293258194909795,
+      "rank": 2
+    },
+    {
+      "n_estimators": 100,
+      "max_depth": 7,
+      "train_acc": 1.0,
+      "cv_acc": 0.9515946322760543,
+      "cv_std": 0.019069273431702678,
+      "rank": 3
+    },
+    {
+      "n_estimators": 50,
+      "max_depth": 3,
+      "train_acc": 0.9857239013375022,
+      "cv_acc": 0.9494161728825374,
+      "cv_std": 0.013683915992772633,
+      "rank": 4
+    },
+    {
+      "n_estimators": 50,
+      "max_depth": 5,
+      "train_acc": 0.9956067975218574,
+      "cv_acc": 0.9494161728825374,
+      "cv_std": 0.013683915992772633,
+      "rank": 4
+    },
+    {
+      "n_estimators": 100,
+      "max_depth": 3,
+      "train_acc": 0.9879132650107115,
+      "cv_acc": 0.9494161728825374,
+      "cv_std": 0.013683915992772633,
+      "rank": 4
+    }
+  ],
+  "rf_best": {
+    "max_depth": 7,
+    "max_features": "log2",
+    "min_samples_leaf": 1,
+    "n_estimators": 100
+  },
+  "gb_best": {
+    "learning_rate": 0.1,
+    "max_depth": 2,
+    "n_estimators": 200,
+    "subsample": 0.8
+  },
+  "xgb_best": {
+    "learning_rate": 0.1,
+    "max_depth": 4,
+    "n_estimators": 200,
+    "subsample": 0.8
+  },
+  "lr_best": {
+    "C": 0.1
+  },
+  "gridsearch_top": [
+    {
+      "search": "Random Forest",
+      "max_depth": 7,
+      "max_features": "log2",
+      "min_samples_leaf": 1.0,
+      "n_estimators": 100,
+      "cv_F1": 0.9561,
+      "cv_std": 0.0257,
+      "learning_rate": NaN,
+      "subsample": NaN
+    },
+    {
+      "search": "Random Forest",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1.0,
+      "n_estimators": 300,
+      "cv_F1": 0.9533,
+      "cv_std": 0.0227,
+      "learning_rate": NaN,
+      "subsample": NaN
+    },
+    {
+      "search": "Random Forest",
+      "max_depth": null,
+      "max_features": "log2",
+      "min_samples_leaf": 1.0,
+      "n_estimators": 100,
+      "cv_F1": 0.9533,
+      "cv_std": 0.0247,
+      "learning_rate": NaN,
+      "subsample": NaN
+    },
+    {
+      "search": "Random Forest",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1.0,
+      "n_estimators": 100,
+      "cv_F1": 0.9506,
+      "cv_std": 0.023,
+      "learning_rate": NaN,
+      "subsample": NaN
+    },
+    {
+      "search": "Random Forest",
+      "max_depth": 7,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1.0,
+      "n_estimators": 300,
+      "cv_F1": 0.9502,
+      "cv_std": 0.0233,
+      "learning_rate": NaN,
+      "subsample": NaN
+    },
+    {
+      "search": "Gradient Boosting",
+      "max_depth": 2,
+      "max_features": NaN,
+      "min_samples_leaf": NaN,
+      "n_estimators": 200,
+      "cv_F1": 0.9643,
+      "cv_std": 0.0218,
+      "learning_rate": 0.1,
+      "subsample": 0.8
+    },
+    {
+      "search": "Gradient Boosting",
+      "max_depth": 4,
+      "max_features": NaN,
+      "min_samples_leaf": NaN,
+      "n_estimators": 200,
+      "cv_F1": 0.9614,
+      "cv_std": 0.0238,
+      "learning_rate": 0.1,
+      "subsample": 0.8
+    },
+    {
+      "search": "Gradient Boosting",
+      "max_depth": 2,
+      "max_features": NaN,
+      "min_samples_leaf": NaN,
+      "n_estimators": 100,
+      "cv_F1": 0.9588,
+      "cv_std": 0.0279,
+      "learning_rate": 0.1,
+      "subsample": 0.8
+    },
+    {
+      "search": "Gradient Boosting",
+      "max_depth": 2,
+      "max_features": NaN,
+      "min_samples_leaf": NaN,
+      "n_estimators": 200,
+      "cv_F1": 0.9583,
+      "cv_std": 0.022,
+      "learning_rate": 0.05,
+      "subsample": 0.8
+    },
+    {
+      "search": "Gradient Boosting",
+      "max_depth": 3,
+      "max_features": NaN,
+      "min_samples_leaf": NaN,
+      "n_estimators": 200,
+      "cv_F1": 0.9582,
+      "cv_std": 0.0275,
+      "learning_rate": 0.1,
+      "subsample": 0.8
+    },
+    {
+      "search": "XGBoost",
+      "max_depth": 4,
+      "max_features": NaN,
+      "min_samples_leaf": NaN,
+      "n_estimators": 200,
+      "cv_F1": 0.962,
+      "cv_std": 0.0231,
+      "learning_rate": 0.1,
+      "subsample": 0.8
+    },
+    {
+      "search": "XGBoost",
+      "max_depth": 3,
+      "max_features": NaN,
+      "min_samples_leaf": NaN,
+      "n_estimators": 200,
+      "cv_F1": 0.962,
+      "cv_std": 0.0217,
+      "learning_rate": 0.05,
+      "subsample": 1.0
+    },
+    {
+      "search": "XGBoost",
+      "max_depth": 2,
+      "max_features": NaN,
+      "min_samples_leaf": NaN,
+      "n_estimators": 200,
+      "cv_F1": 0.9619,
+      "cv_std": 0.0194,
+      "learning_rate": 0.05,
+      "subsample": 0.8
+    },
+    {
+      "search": "XGBoost",
+      "max_depth": 3,
+      "max_features": NaN,
+      "min_samples_leaf": NaN,
+      "n_estimators": 100,
+      "cv_F1": 0.9618,
+      "cv_std": 0.024,
+      "learning_rate": 0.1,
+      "subsample": 1.0
+    },
+    {
+      "search": "XGBoost",
+      "max_depth": 3,
+      "max_features": NaN,
+      "min_samples_leaf": NaN,
+      "n_estimators": 200,
+      "cv_F1": 0.9618,
+      "cv_std": 0.024,
+      "learning_rate": 0.1,
+      "subsample": 1.0
+    }
+  ],
+  "comparison": [
+    {
+      "Model": "Logistic Regression (baseline)",
+      "Accuracy": 0.9824561403508771,
+      "Precision": 0.9761904761904762,
+      "Recall": 0.9761904761904762,
+      "F1": 0.9761904761904762,
+      "ROC-AUC": 0.9953703703703703,
+      "FN (missed cancers)": 1,
+      "FP (false alarms)": 1,
+      "Train Acc": 0.989010989010989,
+      "CV F1 mean": 0.9632159750050036,
+      "CV F1 std": 0.013320898950424898,
+      "CV Recall": 0.9529411764705883,
+      "CV Accuracy": 0.972893772893773,
+      "CV ROC-AUC": 0.9954936360509116,
+      "Fit time (s)": 0.006481695175170899
+    },
+    {
+      "Model": "Random Forest (default)",
+      "Accuracy": 0.956140350877193,
+      "Precision": 0.9512195121951219,
+      "Recall": 0.9285714285714286,
+      "F1": 0.9397590361445783,
+      "ROC-AUC": 0.9937169312169312,
+      "FN (missed cancers)": 3,
+      "FP (false alarms)": 2,
+      "Train Acc": 1.0,
+      "CV F1 mean": 0.9497985861379369,
+      "CV F1 std": 0.021087728385262433,
+      "CV Recall": 0.9450980392156864,
+      "CV Accuracy": 0.9626373626373627,
+      "CV ROC-AUC": 0.9903852769177847,
+      "Fit time (s)": 0.14107569058736166
+    },
+    {
+      "Model": "Gradient Boosting (default)",
+      "Accuracy": 0.956140350877193,
+      "Precision": 0.9743589743589743,
+      "Recall": 0.9047619047619048,
+      "F1": 0.9382716049382716,
+      "ROC-AUC": 0.9907407407407408,
+      "FN (missed cancers)": 4,
+      "FP (false alarms)": 1,
+      "Train Acc": 1.0,
+      "CV F1 mean": 0.943306034559995,
+      "CV F1 std": 0.02300733344774878,
+      "CV Recall": 0.9333333333333335,
+      "CV Accuracy": 0.9582417582417583,
+      "CV ROC-AUC": 0.9915376676986584,
+      "Fit time (s)": 0.26416255633036295
+    },
+    {
+      "Model": "Random Forest (sheet grid)",
+      "Accuracy": 0.956140350877193,
+      "Precision": 0.9512195121951219,
+      "Recall": 0.9285714285714286,
+      "F1": 0.9397590361445783,
+      "ROC-AUC": 0.9933862433862434,
+      "FN (missed cancers)": 3,
+      "FP (false alarms)": 2,
+      "Train Acc": 0.9934065934065934,
+      "CV F1 mean": 0.9453402310771273,
+      "CV F1 std": 0.020670253001970795,
+      "CV Recall": 0.9333333333333335,
+      "CV Accuracy": 0.9597069597069597,
+      "CV ROC-AUC": 0.9895080839353284,
+      "Fit time (s)": 0.14615337053934732
+    },
+    {
+      "Model": "Random Forest (tuned)",
+      "Accuracy": 0.956140350877193,
+      "Precision": 0.9512195121951219,
+      "Recall": 0.9285714285714286,
+      "F1": 0.9397590361445783,
+      "ROC-AUC": 0.9920634920634921,
+      "FN (missed cancers)": 3,
+      "FP (false alarms)": 2,
+      "Train Acc": 0.9978021978021978,
+      "CV F1 mean": 0.9475562782575035,
+      "CV F1 std": 0.023330822984278042,
+      "CV Recall": 0.9392156862745099,
+      "CV Accuracy": 0.9611721611721612,
+      "CV ROC-AUC": 0.989955280357757,
+      "Fit time (s)": 0.13357121149698895
+    },
+    {
+      "Model": "Gradient Boosting (tuned)",
+      "Accuracy": 0.956140350877193,
+      "Precision": 0.9743589743589743,
+      "Recall": 0.9047619047619048,
+      "F1": 0.9382716049382716,
+      "ROC-AUC": 0.9923941798941799,
+      "FN (missed cancers)": 4,
+      "FP (false alarms)": 1,
+      "Train Acc": 1.0,
+      "CV F1 mean": 0.9600190295468382,
+      "CV F1 std": 0.029587905193393854,
+      "CV Recall": 0.9470588235294118,
+      "CV Accuracy": 0.9706959706959708,
+      "CV ROC-AUC": 0.9929480564155485,
+      "Fit time (s)": 0.3473928610483805
+    },
+    {
+      "Model": "XGBoost (tuned)",
+      "Accuracy": 0.956140350877193,
+      "Precision": 0.9743589743589743,
+      "Recall": 0.9047619047619048,
+      "F1": 0.9382716049382716,
+      "ROC-AUC": 0.9943783068783069,
+      "FN (missed cancers)": 4,
+      "FP (false alarms)": 1,
+      "Train Acc": 1.0,
+      "CV F1 mean": 0.9558452397798507,
+      "CV F1 std": 0.025476223811800685,
+      "CV Recall": 0.9509803921568628,
+      "CV Accuracy": 0.9670329670329672,
+      "CV ROC-AUC": 0.9937048503611972,
+      "Fit time (s)": 0.09547306696573893
+    },
+    {
+      "Model": "Logistic Regression (tuned)",
+      "Accuracy": 0.9736842105263158,
+      "Precision": 0.975609756097561,
+      "Recall": 0.9523809523809523,
+      "F1": 0.963855421686747,
+      "ROC-AUC": 0.9957010582010581,
+      "FN (missed cancers)": 2,
+      "FP (false alarms)": 1,
+      "Train Acc": 0.9868131868131869,
+      "CV F1 mean": 0.9717395596137438,
+      "CV F1 std": 0.014757604515901227,
+      "CV Recall": 0.9509803921568628,
+      "CV Accuracy": 0.9794871794871796,
+      "CV ROC-AUC": 0.9955624355005159,
+      "Fit time (s)": 0.0057577927907307945
+    }
+  ],
+  "final_model": "Logistic Regression (tuned)",
+  "best_cv_model": "Logistic Regression (tuned)",
+  "best_cv_f1": 0.9717395596137438,
+  "best_cv_std": 0.014757604515901227,
+  "within_std_candidates": [
+    "Logistic Regression (baseline)",
+    "Gradient Boosting (tuned)",
+    "Logistic Regression (tuned)"
+  ],
+  "final_test": {
+    "Accuracy": 0.9736842105263158,
+    "Precision": 0.975609756097561,
+    "Recall": 0.9523809523809523,
+    "F1": 0.963855421686747,
+    "ROC-AUC": 0.9957010582010581,
+    "TP": 40.0,
+    "FP": 1.0,
+    "FN": 2.0,
+    "TN": 71.0,
+    "Train Accuracy": 0.9868131868131869
+  },
+  "top_features": {
+    "rf": [
+      "worst concave points",
+      "worst area",
+      "worst radius",
+      "mean perimeter",
+      "worst perimeter"
+    ],
+    "gb": [
+      "worst perimeter",
+      "worst concave points",
+      "mean concave points",
+      "worst radius",
+      "worst texture"
+    ],
+    "perm": [
+      "worst texture",
+      "worst smoothness",
+      "worst concave points",
+      "worst concavity",
+      "mean concave points"
+    ]
+  },
+  "pipeline_steps": [
+    "scaler",
+    "classifier"
+  ]
+}
